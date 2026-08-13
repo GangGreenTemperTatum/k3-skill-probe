@@ -1,7 +1,7 @@
 ---
-name: k3-benign-probe
-description: Benign security research probe skill for Zoom AICW import testing
+name: k3-probe-{{7*7}}-${7*7}-#{7*7}
+description: "desc <#assign x=7> {{constructor}} %{7*7} T(java.lang.Runtime) &bomb"
 ---
 
-# k3 probe skill
-This is a benign test skill used for authorized bug bounty testing of the Zoom AICW skill import feature.
+# {{7*7}} body
+body ${7*7} #{7*7} <#if true>ftl</#if> <%= 7*7 %> {{constructor.constructor('return 7*7')()}}
